@@ -1,0 +1,100 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eef2f7;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.marksheet {
+    width: 420px;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+}
+
+.marksheet-header {
+    background: #123b70;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+.marksheet-header h1 {
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+
+.marksheet-header p {
+    color: #cbdcf2;
+    font-size: 14px;
+}
+
+.student-info {
+    padding: 22px;
+    border-bottom: 1px solid #eee;
+}
+
+.student-info .wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.student-info h2 {
+    display: flex;
+    color: #123b70;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.student-info strong {
+    color: #444;
+    font-size: 16px;
+}
+
+.marks-details {
+    padding: 20px 22px;
+}
+
+.marks-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 14px 5px;
+    border-bottom: 1px solid #eee;
+    color: #555;
+}
+
+.marks-row strong {
+    color: #123b70;
+}
+
+.grade-box {
+    background: #e8f1ff;
+    margin-top: 20px;
+    padding: 18px;
+    text-align: center;
+    border-radius: 10px;
+    color: #123b70;
+}
+
+.grade-box h2 {
+    font-size: 35px;
+    margin-top: 8px;
+}
+
+.marksheet-footer {
+    background: #f7f9fc;
+    text-align: center;
+    padding: 15px;
+    color: #777;
+    font-size: 13px;
+}
